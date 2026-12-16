@@ -94,6 +94,8 @@ Users may choose to share information through:
 - PDF, CSV and Excel exports
 - File sharing and backup services
 
+When you type into an address field, the typed address text is sent to Apple Maps for autocomplete suggestions (without student names or other personal fields).
+
 These actions may disclose information to the selected
 recipient or external service.
 
@@ -119,8 +121,10 @@ records.
 
 ## 9. Notifications
 
-Dojo Manager may request permission to display local
-notifications, including reminders about expiring waivers.
+Dojo Manager may request permission to display local 
+notifications, including reminders about expiring waivers. 
+Waiver reminders omit student names and show only the 
+expiry date.
 
 Notification permissions and previews can be managed through
 your device's Settings application.
